@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" crossorigin href="/mobile-Tailwind/assets/index--yKG7ccL.css">
+  </head>
+  <body>
+    <header class="bg-[#212121] text-white">
+      <nav
+        class="max-w-7xl px-4 py-4 flex items-center justify-between mx-auto"
+      >
+        <!-- start logo -->
+        <div class="font-sans font-semibold text-lg">Material Tailwind</div>
+        <!-- end logo -->
+
+        <!-- start menu -->
+        <nav class="hidden md:flex space-x-6 ml-10">
+          <a class="" href="#">Home</a>
+          <a class="" href="#">About Us</a>
+          <a class="" href="#">Contact Us</a>
+          <a class="" href="#">Docs</a>
+        </nav>
+        <!-- end menu -->
+
+        <!-- start social -->
+        <div class="hidden md:flex space-x-4">
+          <button
+            class="w-8 h-8 flex justify-center items-center rounded-lg hover:bg-white/20 duration-300"
+          >
+            <img
+              class="w-4 h-4"
+              src="data:image/svg+xml,%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Transformed%20by:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%20-2%2020%2020'%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20fill='%23ffffff'%20stroke='%23ffffff'%3e%3cg%20id='SVGRepo_bgCarrier'%20stroke-width='0'/%3e%3cg%20id='SVGRepo_tracerCarrier'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20id='SVGRepo_iconCarrier'%3e%3ctitle%3etwitter%20[%23ffffff]%3c/title%3e%3cdesc%3eCreated%20with%20Sketch.%3c/desc%3e%3cdefs%3e%3c/defs%3e%3cg%20id='Page-1'%20stroke='none'%20stroke-width='1'%20fill='none'%20fill-rule='evenodd'%3e%3cg%20id='Dribbble-Light-Preview'%20transform='translate(-60.000000,%20-7521.000000)'%20fill='%23ffffff'%3e%3cg%20id='icons'%20transform='translate(56.000000,%20160.000000)'%3e%3cpath%20d='M10.29,7377%20C17.837,7377%2021.965,7370.84365%2021.965,7365.50546%20C21.965,7365.33021%2021.965,7365.15595%2021.953,7364.98267%20C22.756,7364.41163%2023.449,7363.70276%2024,7362.8915%20C23.252,7363.21837%2022.457,7363.433%2021.644,7363.52751%20C22.5,7363.02244%2023.141,7362.2289%2023.448,7361.2926%20C22.642,7361.76321%2021.761,7362.095%2020.842,7362.27321%20C19.288,7360.64674%2016.689,7360.56798%2015.036,7362.09796%20C13.971,7363.08447%2013.518,7364.55538%2013.849,7365.95835%20C10.55,7365.79492%207.476,7364.261%205.392,7361.73762%20C4.303,7363.58363%204.86,7365.94457%206.663,7367.12996%20C6.01,7367.11125%205.371,7366.93797%204.8,7366.62489%20L4.8,7366.67608%20C4.801,7368.5989%206.178,7370.2549%208.092,7370.63591%20C7.488,7370.79836%206.854,7370.82199%206.24,7370.70483%20C6.777,7372.35099%208.318,7373.47829%2010.073,7373.51078%20C8.62,7374.63513%206.825,7375.24554%204.977,7375.24358%20C4.651,7375.24259%204.325,7375.22388%204,7375.18549%20C5.877,7376.37088%208.06,7377%2010.29,7376.99705'%20id='twitter-[%23ffffff]'%3e%3c/path%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/svg%3e"
+              alt=""
+            />
+          </button>
+          <button
+            class="w-8 h-8 flex justify-center items-center rounded-lg hover:bg-white/20 duration-300"
+          >
+            <img
+              class="w-[20px] h-[20px]"
+              src="data:image/svg+xml,%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Transformed%20by:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20fill='%23ffffff'%20width='800px'%20height='800px'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20id='SVGRepo_bgCarrier'%20stroke-width='0'/%3e%3cg%20id='SVGRepo_tracerCarrier'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20id='SVGRepo_iconCarrier'%3e%3cpath%20d='M12%202.03998C6.5%202.03998%202%206.52998%202%2012.06C2%2017.06%205.66%2021.21%2010.44%2021.96V14.96H7.9V12.06H10.44V9.84998C10.44%207.33998%2011.93%205.95998%2014.22%205.95998C15.31%205.95998%2016.45%206.14998%2016.45%206.14998V8.61998H15.19C13.95%208.61998%2013.56%209.38998%2013.56%2010.18V12.06H16.34L15.89%2014.96H13.56V21.96C15.9164%2021.5878%2018.0622%2020.3855%2019.6099%2018.57C21.1576%2016.7546%2022.0054%2014.4456%2022%2012.06C22%206.52998%2017.5%202.03998%2012%202.03998Z'/%3e%3c/g%3e%3c/svg%3e"
+              alt=""
+            />
+          </button>
+          <button
+            class="w-8 h-8 flex justify-center items-center rounded-lg hover:bg-white/20 duration-300"
+          >
+            <img
+              class="w-[22px] h-[22px]"
+              src="data:image/svg+xml,%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Transformed%20by:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%200%20192%20192'%20xmlns='http://www.w3.org/2000/svg'%20fill='none'%3e%3cg%20id='SVGRepo_bgCarrier'%20stroke-width='0'/%3e%3cg%20id='SVGRepo_tracerCarrier'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20id='SVGRepo_iconCarrier'%3e%3cpath%20stroke='%23ffffff'%20stroke-width='12'%20d='M96%20162c-14.152%200-24.336-.007-32.276-.777-7.849-.761-12.87-2.223-16.877-4.741a36%2036%200%200%201-11.33-11.329c-2.517-4.007-3.98-9.028-4.74-16.877C30.007%20120.336%2030%20110.152%2030%2096c0-14.152.007-24.336.777-32.276.76-7.849%202.223-12.87%204.74-16.877a36%2036%200%200%201%2011.33-11.33c4.007-2.517%209.028-3.98%2016.877-4.74C71.663%2030.007%2081.847%2030%2096%2030c14.152%200%2024.336.007%2032.276.777%207.849.76%2012.87%202.223%2016.877%204.74a36%2036%200%200%201%2011.329%2011.33c2.518%204.007%203.98%209.028%204.741%2016.877.77%207.94.777%2018.124.777%2032.276%200%2014.152-.007%2024.336-.777%2032.276-.761%207.849-2.223%2012.87-4.741%2016.877a36%2036%200%200%201-11.329%2011.329c-4.007%202.518-9.028%203.98-16.877%204.741-7.94.77-18.124.777-32.276.777Z'/%3e%3ccircle%20cx='96'%20cy='96'%20r='30'%20stroke='%23ffffff'%20stroke-width='12'/%3e%3ccircle%20cx='135'%20cy='57'%20r='9'%20fill='%23ffffff'/%3e%3c/g%3e%3c/svg%3e"
+              alt=""
+            />
+          </button>
+
+          <button
+            class="w-[82px] h-[32px] text-black font-medium text-sm bg-white rounded-lg hover:shadow-lg/20 shadow-white duration-300"
+          >
+            BLOCKS
+          </button>
+        </div>
+        <!-- end social -->
+
+        <!-- start menu mobile -->
+
+        <button
+          class="md:hidden w-[40px] h-[40px] flex justify-center items-center"
+        >
+          <img class="w-6 h-6" src="data:image/svg+xml,%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Transformed%20by:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20id='SVGRepo_bgCarrier'%20stroke-width='0'/%3e%3cg%20id='SVGRepo_tracerCarrier'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20id='SVGRepo_iconCarrier'%3e%3cpath%20d='M4%206H20M4%2012H20M4%2018H20'%20stroke='%23ffffff'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/g%3e%3c/svg%3e" alt="" />
+        </button>
+
+        <!-- end menu mobile -->
+      </nav>
+    </header>
+
+    <!-- strat hero section -->
+    <section class="bg-[#212121] text-white">
+      <div
+        class="max-w-7xl mx-auto px-4 py-16 grid grid-cols-1 md:grid-cols-2 gap-8 items-center"
+      >
+        <!-- start text  -->
+        <div>
+          <h1 class="heading-xl mb-6">Your Perfect Learning App</h1>
+          <p class="text-base-up mb-6">
+            Build modern websites with Tailwind CSS & HTML easily.
+          </p>
+          <h6 class="font-semibold font-sans text-base mb-4">Get the app</h6>
+          <div class="flex flex-col md:flex-row md:gap-4">
+            <button
+              class="bg-white text-black flex justify-center font-sans font-semibold items-center text-sm py-3.5 px-7 gap-3 rounded-lg mb-2 md:w-4/12"
+            >
+              <img
+                class="w-6 h-6"
+                src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'%20standalone='no'?%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Generator:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='-1.5%200%2020%2020'%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3ctitle%3eapple%20[%23173]%3c/title%3e%3cdesc%3eCreated%20with%20Sketch.%3c/desc%3e%3cdefs%3e%3c/defs%3e%3cg%20id='Page-1'%20stroke='none'%20stroke-width='1'%20fill='none'%20fill-rule='evenodd'%3e%3cg%20id='Dribbble-Light-Preview'%20transform='translate(-102.000000,%20-7439.000000)'%20fill='%23000000'%3e%3cg%20id='icons'%20transform='translate(56.000000,%20160.000000)'%3e%3cpath%20d='M57.5708873,7282.19296%20C58.2999598,7281.34797%2058.7914012,7280.17098%2058.6569121,7279%20C57.6062792,7279.04%2056.3352055,7279.67099%2055.5818643,7280.51498%20C54.905374,7281.26397%2054.3148354,7282.46095%2054.4735932,7283.60894%20C55.6455696,7283.69593%2056.8418148,7283.03894%2057.5708873,7282.19296%20M60.1989864,7289.62485%20C60.2283111,7292.65181%2062.9696641,7293.65879%2063,7293.67179%20C62.9777537,7293.74279%2062.562152,7295.10677%2061.5560117,7296.51675%20C60.6853718,7297.73474%2059.7823735,7298.94772%2058.3596204,7298.97372%20C56.9621472,7298.99872%2056.5121648,7298.17973%2054.9134635,7298.17973%20C53.3157735,7298.17973%2052.8162425,7298.94772%2051.4935978,7298.99872%20C50.1203933,7299.04772%2049.0738052,7297.68074%2048.197098,7296.46676%20C46.4032359,7293.98379%2045.0330649,7289.44985%2046.8734421,7286.3899%20C47.7875635,7284.87092%2049.4206455,7283.90793%2051.1942837,7283.88393%20C52.5422083,7283.85893%2053.8153044,7284.75292%2054.6394294,7284.75292%20C55.4635543,7284.75292%2057.0106846,7283.67793%2058.6366882,7283.83593%20C59.3172232,7283.86293%2061.2283842,7284.09893%2062.4549652,7285.8199%20C62.355868,7285.8789%2060.1747177,7287.09489%2060.1989864,7289.62485'%20id='apple-[%23173]'%3e%3c/path%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/svg%3e"
+                alt=""
+              />
+              <p class="text-[#263238]">APP STORE</p>
+            </button>
+            <button
+              class="bg-white text-black flex justify-center font-sans font-semibold items-center text-sm py-3.5 px-7 gap-3 rounded-lg md:flex-row mb-2 md:w-4/12"
+            >
+              <img
+                class="w-6 h-6"
+                src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'%20standalone='no'?%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Generator:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='-0.5%200%2048%2048'%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3ctitle%3eGoogle-color%3c/title%3e%3cdesc%3eCreated%20with%20Sketch.%3c/desc%3e%3cdefs%3e%3c/defs%3e%3cg%20id='Icons'%20stroke='none'%20stroke-width='1'%20fill='none'%20fill-rule='evenodd'%3e%3cg%20id='Color-'%20transform='translate(-401.000000,%20-860.000000)'%3e%3cg%20id='Google'%20transform='translate(401.000000,%20860.000000)'%3e%3cpath%20d='M9.82727273,24%20C9.82727273,22.4757333%2010.0804318,21.0144%2010.5322727,19.6437333%20L2.62345455,13.6042667%20C1.08206818,16.7338667%200.213636364,20.2602667%200.213636364,24%20C0.213636364,27.7365333%201.081,31.2608%202.62025,34.3882667%20L10.5247955,28.3370667%20C10.0772273,26.9728%209.82727273,25.5168%209.82727273,24'%20id='Fill-1'%20fill='%23FBBC05'%3e%3c/path%3e%3cpath%20d='M23.7136364,10.1333333%20C27.025,10.1333333%2030.0159091,11.3066667%2032.3659091,13.2266667%20L39.2022727,6.4%20C35.0363636,2.77333333%2029.6954545,0.533333333%2023.7136364,0.533333333%20C14.4268636,0.533333333%206.44540909,5.84426667%202.62345455,13.6042667%20L10.5322727,19.6437333%20C12.3545909,14.112%2017.5491591,10.1333333%2023.7136364,10.1333333'%20id='Fill-2'%20fill='%23EB4335'%3e%3c/path%3e%3cpath%20d='M23.7136364,37.8666667%20C17.5491591,37.8666667%2012.3545909,33.888%2010.5322727,28.3562667%20L2.62345455,34.3946667%20C6.44540909,42.1557333%2014.4268636,47.4666667%2023.7136364,47.4666667%20C29.4455,47.4666667%2034.9177955,45.4314667%2039.0249545,41.6181333%20L31.5177727,35.8144%20C29.3995682,37.1488%2026.7323182,37.8666667%2023.7136364,37.8666667'%20id='Fill-3'%20fill='%2334A853'%3e%3c/path%3e%3cpath%20d='M46.1454545,24%20C46.1454545,22.6133333%2045.9318182,21.12%2045.6113636,19.7333333%20L23.7136364,19.7333333%20L23.7136364,28.8%20L36.3181818,28.8%20C35.6879545,31.8912%2033.9724545,34.2677333%2031.5177727,35.8144%20L39.0249545,41.6181333%20C43.3393409,37.6138667%2046.1454545,31.6490667%2046.1454545,24'%20id='Fill-4'%20fill='%234285F4'%3e%3c/path%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/svg%3e"
+                alt=""
+              />
+              <p class="text-[#263238]">GOOGLE PLAY</p>
+            </button>
+          </div>
+        </div>
+        <!-- end text  -->
+        <!-- start image iphonee -->
+        <div class="flex justify-center">
+          <img class="w-[470px] h-[640px]" src="/mobile-Tailwind/assets/iphones-Broei4qM.png" alt="" />
+        </div>
+        <!-- end image iphonee -->
+      </div>
+    </section>
+    <!-- end hero section -->
+
+    <!-- start Learning  App -->
+    <section>
+      <div
+        class="w-10/12 mx-auto md:mt-[-130px] mt-[-100px] rounded-xl bg-white p-5 md:p-14 shadow-md"
+      >
+        <h1 class="text-2xl md:text-3xl font-bold mb-4 text-[#263238]">
+          Learning App
+        </h1>
+        <p class="text-gray-600">
+          Download our app to dive into a vast library of courses, tutorials,
+          and study <br />
+          materials on a wide range of subjects - from programming and language
+          <br />
+          learning to personal development and beyond
+        </p>
+      </div>
+    </section>
+    <!-- end  Learning APP -->
+
+    <!-- start vidio  -->
+    <section>
+      <div class="container p-8 flex justify-center w-10/12 mx-auto py-16">
+        <img src="/mobile-Tailwind/assets/Background-YTBtyWC1.png" alt="" />
+      </div>
+    </section>
+    <!-- end vidio  -->
+
+    <!-- start diverse learnin  -->
+
+    <section class="py-28 px-4">
+      <div class="container text-center mx-auto">
+        <p class="font-sans text-lg text-bold font-semibold text-[#263238]">
+          Your Learning App
+        </p>
+        <h1 class="heading-lg text-[#263238]">Diverse Learning Resources</h1>
+        <p class="text-base-up py-5 px-4 text-gray-600">
+          Access your learning materials on the go. Whether you're commuting,
+          waiting for a friend, or just have a few minutes to spare,<br />
+          our app fits seamlessly into your busy life.
+        </p>
+      </div>
+
+      <!-- کارت‌ها -->
+      <div
+        class="container mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-8 mt-10"
+      >
+        <!-- کارت 1 -->
+        <div class="flex flex-col p-6 md:gap-4 gap-2">
+          <div
+            class="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-black flex justify-center items-center md:mx-0 mx-auto"
+          >
+            <img src="data:image/svg+xml,%3csvg%20xmlns:xlink='http://www.w3.org/1999/xlink'%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%20aria-hidden='true'%20class='h-6%20w-6'%20width='24'%20height='24'%20%3e%3cpath%20fill-rule='evenodd'%20d='M12%201.5a.75.75%200%2001.75.75V4.5a.75.75%200%2001-1.5%200V2.25A.75.75%200%200112%201.5zM5.636%204.136a.75.75%200%20011.06%200l1.592%201.591a.75.75%200%2001-1.061%201.06l-1.591-1.59a.75.75%200%20010-1.061zm12.728%200a.75.75%200%20010%201.06l-1.591%201.592a.75.75%200%2001-1.06-1.061l1.59-1.591a.75.75%200%20011.061%200zm-6.816%204.496a.75.75%200%2001.82.311l5.228%207.917a.75.75%200%2001-.777%201.148l-2.097-.43%201.045%203.9a.75.75%200%2001-1.45.388l-1.044-3.899-1.601%201.42a.75.75%200%2001-1.247-.606l.569-9.47a.75.75%200%2001.554-.68zM3%2010.5a.75.75%200%2001.75-.75H6a.75.75%200%20010%201.5H3.75A.75.75%200%20013%2010.5zm14.25%200a.75.75%200%2001.75-.75h2.25a.75.75%200%20010%201.5H18a.75.75%200%2001-.75-.75zm-8.962%203.712a.75.75%200%20010%201.061l-1.591%201.591a.75.75%200%2011-1.061-1.06l1.591-1.592a.75.75%200%20011.06%200z'%20clip-rule='evenodd'%20fill='%23FFFFFF'%3e%3c/path%3e%3c/svg%3e" alt="" />
+          </div>
+          <h5
+            class="font-sans text-lg md:text-xl font-semibold text-center md:text-left"
+          >
+            Expert Instructors
+          </h5>
+          <p
+            class="text-sm md:text-base font-sans text-gray-600 text-center md:text-left"
+          >
+            Learn from the best. Our instructors are industry experts,
+            academics, and seasoned professionals dedicated to helping you.
+          </p>
+        </div>
+
+        <!-- کارت 2 -->
+        <div class="flex flex-col p-6 md:gap-4 gap-2">
+          <div
+            class="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-black flex justify-center items-center md:mx-0 mx-auto"
+          >
+            <img src="data:image/svg+xml,%3csvg%20xmlns:xlink='http://www.w3.org/1999/xlink'%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%20aria-hidden='true'%20class='h-6%20w-6'%20width='24'%20height='24'%20%3e%3cpath%20d='M11.645%2020.91l-.007-.003-.022-.012a15.247%2015.247%200%2001-.383-.218%2025.18%2025.18%200%2001-4.244-3.17C4.688%2015.36%202.25%2012.174%202.25%208.25%202.25%205.322%204.714%203%207.688%203A5.5%205.5%200%200112%205.052%205.5%205.5%200%200116.313%203c2.973%200%205.437%202.322%205.437%205.25%200%203.925-2.438%207.111-4.739%209.256a25.175%2025.175%200%2001-4.244%203.17%2015.247%2015.247%200%2001-.383.219l-.022.012-.007.004-.003.001a.752.752%200%2001-.704%200l-.003-.001z'%20fill='%23FFFFFF'%3e%3c/path%3e%3c/svg%3e" alt="" />
+          </div>
+          <h5
+            class="font-sans text-lg md:text-xl font-semibold text-center md:text-left"
+          >
+            Interactive Learning
+          </h5>
+          <p
+            class="text-sm md:text-base font-sans text-gray-600 text-center md:text-left"
+          >
+            Engage with interactive quizzes, hands-on exercises, and discussion
+            forums to reinforce your understanding and connect.
+          </p>
+        </div>
+
+        <!-- کارت 3 -->
+        <div class="flex flex-col p-6 md:gap-4 gap-2">
+          <div
+            class="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-black flex justify-center items-center md:mx-0 mx-auto"
+          >
+            <img src="data:image/svg+xml,%3csvg%20xmlns:xlink='http://www.w3.org/1999/xlink'%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%20aria-hidden='true'%20class='h-6%20w-6'%20width='24'%20height='24'%20%3e%3cpath%20fill-rule='evenodd'%20d='M12%201.5a5.25%205.25%200%2000-5.25%205.25v3a3%203%200%2000-3%203v6.75a3%203%200%20003%203h10.5a3%203%200%20003-3v-6.75a3%203%200%2000-3-3v-3c0-2.9-2.35-5.25-5.25-5.25zm3.75%208.25v-3a3.75%203.75%200%2010-7.5%200v3h7.5z'%20clip-rule='evenodd'%20fill='%23FFFFFF'%3e%3c/path%3e%3c/svg%3e" alt="" />
+          </div>
+          <h5
+            class="font-sans text-lg md:text-xl font-semibold text-center md:text-left"
+          >
+            Achievement Unlocked
+          </h5>
+          <p
+            class="text-sm md:text-base font-sans text-gray-600 text-center md:text-left"
+          >
+            Earn certificates and badges as you complete courses, showcasing
+            your newfound skills to the world.
+          </p>
+        </div>
+
+        <!-- کارت 4 -->
+        <div class="flex flex-col p-6 md:gap-4 gap-2">
+          <div
+            class="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-black flex justify-center items-center md:mx-0 mx-auto"
+          >
+            <img src="data:image/svg+xml,%3csvg%20xmlns:xlink='http://www.w3.org/1999/xlink'%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%20aria-hidden='true'%20class='h-6%20w-6'%20width='24'%20height='24'%20%3e%3cpath%20d='M12%20.75a8.25%208.25%200%2000-4.135%2015.39c.686.398%201.115%201.008%201.134%201.623a.75.75%200%2000.577.706c.352.083.71.148%201.074.195.323.041.6-.218.6-.544v-4.661a6.714%206.714%200%2001-.937-.171.75.75%200%2011.374-1.453%205.261%205.261%200%20002.626%200%20.75.75%200%2011.374%201.452%206.712%206.712%200%2001-.937.172v4.66c0%20.327.277.586.6.545.364-.047.722-.112%201.074-.195a.75.75%200%2000.577-.706c.02-.615.448-1.225%201.134-1.623A8.25%208.25%200%200012%20.75z'%20fill='%23FFFFFF'%3e%3c/path%3e%3cpath%20fill-rule='evenodd'%20d='M9.013%2019.9a.75.75%200%2001.877-.597%2011.319%2011.319%200%20004.22%200%20.75.75%200%2011.28%201.473%2012.819%2012.819%200%2001-4.78%200%20.75.75%200%2001-.597-.876zM9.754%2022.344a.75.75%200%2001.824-.668%2013.682%2013.682%200%20002.844%200%20.75.75%200%2011.156%201.492%2015.156%2015.156%200%2001-3.156%200%20.75.75%200%2001-.668-.824z'%20clip-rule='evenodd'%20fill='%23FFFFFF'%3e%3c/path%3e%3c/svg%3e" alt="" />
+          </div>
+          <h5
+            class="font-sans text-lg md:text-xl font-semibold text-center md:text-left"
+          >
+            Personalized Progress Tracking
+          </h5>
+          <p
+            class="text-sm md:text-base font-sans text-gray-600 text-center md:text-left"
+          >
+            Stay on top of your learning journey with progress tracking and
+            personalized recommendations to keep you motivated.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- end diverse learnin  -->
+
+    <!-- start mobile convenience -->
+    <section class="section-compact">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center px-4"
+      >
+        <!-- start phone preview -->
+        <div class="flex justify-center">
+          <img class="w-[320px] md:w-[360px]" src="/mobile-Tailwind/assets/iphone2-D-3uMwEO.png" alt="" />
+        </div>
+        <!-- end phone preview -->
+
+        <!-- start stats -->
+        <div class="text-center md:text-left">
+          <h3 class="heading-lg text-[#263238]">Mobile Convenience</h3>
+          <p class="text-gray-600 mt-4 text-base-up">
+            Access your learning materials on the go.
+          </p>
+
+          <div class="grid grid-cols-2 stats-grid mt-10">
+            <!-- item -->
+            <div>
+              <div class="stat-value text-[#263238]">100</div>
+              <div class="text-gray-600 stat-label">Learning Courses</div>
+            </div>
+            <!-- item -->
+            <div>
+              <div class="stat-value text-[#263238]">500+</div>
+              <div class="text-gray-600 stat-label">Expert Instructors</div>
+            </div>
+            <!-- item -->
+            <div>
+              <div class="stat-value text-[#263238]">24/7</div>
+              <div class="text-gray-600 stat-label">Support</div>
+            </div>
+            <!-- item -->
+            <div>
+              <div class="stat-value text-[#263238]">5/5</div>
+              <div class="text-gray-600 stat-label">Review Stars</div>
+            </div>
+          </div>
+        </div>
+        <!-- end stats -->
+      </div>
+    </section>
+    <!-- end mobile convenience -->
+
+    <!-- start testimonials -->
+    <section class="py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <div
+          class="w-12 h-12 rounded-lg bg-black mx-auto flex items-center justify-center"
+        >
+          <img src="data:image/svg+xml,%3csvg%20xmlns:xlink='http://www.w3.org/1999/xlink'%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='currentColor'%20aria-hidden='true'%20class='h-6%20w-6'%20width='24'%20height='24'%20%3e%3cpath%20fill-rule='evenodd'%20d='M7.5%206a4.5%204.5%200%20119%200%204.5%204.5%200%2001-9%200zM3.751%2020.105a8.25%208.25%200%200116.498%200%20.75.75%200%2001-.437.695A18.683%2018.683%200%200112%2022.5c-2.786%200-5.433-.608-7.812-1.7a.75.75%200%2001-.437-.695z'%20clip-rule='evenodd'%20fill='%23FFFFFF'%3e%3c/path%3e%3c/svg%3e" alt="" />
+        </div>
+        <h3 class="text-2xl md:text-3xl font-bold text-[#263238] mt-6">
+          What Clients Say
+        </h3>
+        <p class="text-gray-600 mt-3 max-w-3xl mx-auto">
+          Discover what our valued clients have to say about their experiences
+          with our services.
+        </p>
+
+        <!-- cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+          <!-- card -->
+          <div class="rounded-xl border border-gray-200 p-6 text-left">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-gray-200">
+                <img class="rounded-full" src="/mobile-Tailwind/assets/avatar1-CIijDKG1.jpg" alt="" />
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-[#263238]">
+                  Jessica Davis
+                </div>
+                <div class="text-xs text-gray-500">
+                  CEO @ Marketing Digital Ltd.
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 text-sm mt-4">
+              This app is a game changer. Their dedication and experts helped
+              our team upskill fast. Highly recommend their services!
+            </p>
+          </div>
+
+          <!-- card -->
+          <div class="rounded-xl border border-gray-200 p-6 text-left">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-gray-200">
+                <img class="rounded-full" src="/mobile-Tailwind/assets/avatar2-D3qk-xiI.jpg" alt="" />
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-[#263238]">
+                  Mary Joshish
+                </div>
+                <div class="text-xs text-gray-500">Marketing @ Apple Inc.</div>
+              </div>
+            </div>
+            <p class="text-gray-600 text-sm mt-4">
+              I understand my users and their progress better now. Clear reports
+              and support help us plan and improve our content.
+            </p>
+          </div>
+
+          <!-- card -->
+          <div class="rounded-xl border border-gray-200 p-6 text-left">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-gray-200">
+                <img class="rounded-full" src="/mobile-Tailwind/assets/avatar3-CYrh6RTW.jpg" alt="" />
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-[#263238]">
+                  Marcell Block
+                </div>
+                <div class="text-xs text-gray-500">CFO @ Apple Inc.</div>
+              </div>
+            </div>
+            <p class="text-gray-600 text-sm mt-4">
+              They not only met but exceeded our expectations. Their
+              professional team boosted our internal learning and performance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end testimonials -->
+
+    <!-- start FAQ -->
+    <section class="py-24">
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <h3 class="heading-lg text-[#263238]">Frequently asked questions</h3>
+        <p class="text-gray-600 mt-3 max-w-3xl mx-auto text-base-up">
+          A lot of people don’t appreciate the moment until it’s passed. I’m not
+          trying my hardest, and I’m not trying to do.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left mt-12">
+          <!-- item -->
+          <div>
+            <h5
+              class="font-semibold text-[#263238] text-base-up truncate leading-tight"
+            >
+              How do I get started?
+            </h5>
+            <p class="text-[#9E9EAB] text-base-up mt-2">
+              Getting started is easy! Provide a brief overview of initial steps
+              or link to a detailed guide.
+            </p>
+          </div>
+          <!-- item -->
+          <div>
+            <h5
+              class="font-semibold text-[#263238] text-base-up truncate leading-tight"
+            >
+              Is there a free trial available?
+            </h5>
+            <p class="text-[#9E9EAB] text-base-up mt-2">
+              Yes, we offer a 30-day free trial so you can experience our mobile
+              application with no commitment.
+            </p>
+          </div>
+          <!-- item -->
+          <div>
+            <h5
+              class="font-semibold text-[#263238] text-base-up truncate leading-tight"
+            >
+              How can I upgrade my account?
+            </h5>
+            <p class="text-[#9E9EAB] text-base-up mt-2">
+              Log in and navigate to the Upgrade/Account section in your
+              dashboard. Follow the prompts.
+            </p>
+          </div>
+          <!-- item -->
+          <div>
+            <h5
+              class="font-semibold text-[#263238] text-base-up truncate leading-tight"
+            >
+              Can I cancel my subscription anytime?
+            </h5>
+            <p class="text-[#9E9EAB] text-base-up mt-2">
+              Absolutely, you can cancel at any time via your account settings.
+              Your subscription remains active until the end of the billing
+              cycle.
+            </p>
+          </div>
+          <!-- item -->
+          <div>
+            <h5
+              class="font-semibold text-[#263238] text-base-up truncate leading-tight"
+            >
+              How can I upgrade my account to paid?
+            </h5>
+            <p class="text-[#9E9EAB] text-base-up mt-2">
+              Go to the billing section in your dashboard and select your
+              preferred plan your dashboard and select your support team is here
+              to assist.
+            </p>
+          </div>
+          <!-- item -->
+          <div>
+            <h5
+              class="font-semibold text-[#263238] text-base-up truncate leading-tight"
+            >
+              What if I need help or have technical issues?
+            </h5>
+            <p class="text-[#9E9EAB] text-base-up mt-2">
+              Our dedicated support team is here to assist. Submit a ticket via
+              the support panel and we’ll get back to you promptly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end FAQ -->
+
+    <!-- start footer -->
+    <footer class="bg-[#212121] text-white">
+      <div
+        class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-start"
+      >
+        <!-- left -->
+        <div>
+          <div class="font-sans font-semibold text-lg">Material Tailwind</div>
+          <p class="text-white/70 text-sm mt-2">
+            The reward for getting on the stage is fame.
+          </p>
+          <div class="flex items-center gap-4 mt-6">
+            <button
+              class="bg-white text-black flex justify-center font-sans font-semibold items-center text-sm py-3 px-5 gap-3 rounded-lg"
+            >
+              <img class="w-5 h-5" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAZKADAAQAAAABAAAAZAAAAAAvu95BAAAHiElEQVR4Ae2ce4gVVRzHXTczy0euaCVrZhK2PQgzUapt14oMo6xIkqgw7UFFD5H+rKAIFYoIIyQoeyJFEJpZiJVpZpRZSQ+z0HUXU1PLtOyl1edLVxiXuXrvnHP2nplzfvDhzs7OnPk95rx+59zbrVuU6IHogeiB6IHogeiB6IHoAfseqLdfZC5LPAatj4VG+BP+gihd7IEjeN5ouBcWwRb4FyZAzURKhSay+TqYDC1wNCTlqOQf8ditB06n+DdgD6g2pFHTGoJOQciRWHkLbIa0ICTPjQrCIzU0soFnz4J/IOn4tONdXDMUojjygEZOr0Ga89POLeXa/o50Cb5YNVOPQZrjy517kOvrgvecIwfcVmUw/uD6Vke6BF/seXhgO5SrCWnnl3N97+A958ABmmcshDSnlzun2fl0B7rEIvHARfAblHN+2vlPuL4fRLHsgZ6U9xSkOb3cOeWtJlrWIxZX8sBIPn+Bcs5POz8zes+dB2ZUGQzNUQa4Uyfskntg/tuQVgvSzq3m2pPDdplb6/tS/A5Ic37ncwu4brhbdWLpp+ICTe46Oz/5t/JZT8IgiOLYA82Ur/lEMgDJ43X8Txlfr9eAvFYO51UjWo5W/iopGtKugSXwNCj97rUUKSBteFqjJiUHtRz7TYlP+dwNuRBfMpt6MfR2a6TUvYTa+32gt1xN0eFEtqhjVzOlvkT3HUq0VNsLBsMQ6A1/g+YxW2EbqAyVtR+6RGoZEK1la9ipydwYOKP0t+YFCo4c0Q5fwQewEtpgJ2QVrY+MACUfx8FY6A/yg1AwJfr8GdbDKlgBa2EjFE7kgKvhWVCbLuMrQW/uArgdRkI1omDfCq/CXqjkeZ2vUdN3PxRmiVfN0hRQJ1vJcmpnhyT/VpPyJkyDcjNtNV83wltQTeCTz0k7VlP2EgyD3EoTmr8OaobSjMx6Tn1LB8yDqTAerofnQedtPy+p5wbKnwx60XIlk9D2e0gaU5RjvRAPQU/IhWhXYLVrE3kMllL+GqV5Kxqx3A1ZO9C8BUXD4tnQHbyUG9BKo6K8OdZEX81h9BLqZcwsLiKqJN/DoFFOSFKPsRq8uPBpZj82cOdiMHnT8nivhsJToBd4JaqyeXSoic6bsHmcV1EoKaOckJQzMS5v98rei0v2e/fxeGDBUDPV4l0USgqdwue3kLc3PKu+Sv1MK9nu5cd9aKVhX1YD83afkpxK31sXG0M0pcqbIXc5nYzeVFOl5ll5MutiIyAnodXZ1jXzs0DV5JdhmSv1bARkGMpphBWCKPsw16WhpgGpQzktFukzBFmGkd+5NNQ0IOrYCrOCVoGj51dwjdElpgFRh64hbwiiZYTPXRtqGpAeKDjUtZKelP81emjjg1MxDYgWZfo51dCfwttQxclQN2miaUC0wSCUDn0HtmqfllMxDYjXy5aWPafaoZSJUzENiBZlQhHZ6rw1MA2I8zfGo2hr16Pz9JBpQCrZc+uRT41UOYG7nW/3MQ3IbiMT83Wz5ludf1vLugWmAdmFRtoCE4JovnW8a0NNA6KRx4+ulfSkfHXol7jWxTQgWpTqcK2kR+VfhS5OR5amAdFEaaNHDnOtypk84EKXDzENiEZZX7pU0LOyld2eAX1c6WUaEK2gKekWkrRi7LWuDDYNiPRqh99dKehhuZqL3AONLnSz0UGpjMthoAsFPS1zEHqp+VoCVrMVNgKyF6VaoQlCktEYq6C8Y9NoGwHRG3IatIDz5JtN4y2UNZYytMF6Gag/NRYbAZESWsodD/pR+5BEffD5oKCsAW/6UuV4VoDeklBZhe0TwEhs1RDN2IeDdjCG1mwdCIBGXUqtyA9fwB6oqWj34q8Qag1J2t2BH4ZliYaNeciB52qLjH7tIMr/u1N+yuIImwHRaGtuFiUKeM9z2JSpybIZEPl1OYSWSpHdSdHeLc1NMk0YbQfkBxR5MaldgMcfYrO+vJRJbAdEHZt+7GVnJm3yf5PmIQtBC3feiIL8DCRHHaEcv4fdXk6Oz0ExfdMolEDITi3WTQJvZQ6ahRSQd7FXKSRvRfuY1kMIQdE3q871NhIJxW7iWMO/ogflUWy0PUBKuNHeob6qoDF5kQOiH2dT/io3cimaait/EYOijnx6biKRUPROjov4wwIvYJfXHXkiBgcdatf4fChSLVmHPUMOsjJnf5yIvlonKEJQ9AXQy3Lm/1R1x3B2C+Q5KPvQfzbUQyHkLqzQTpW8BuUVdO9TiEgkjHiE4zzOT95Hb+3Jcia1qnYrsagBRoGNCZUWgzpgE7TDVtDsWbXQVrLvI8qaCirfmdQ5K/nwBetHB+6AmaBtNNWK1l4Ww1LQ5ExLpmoK1cYryNrEpompRkLNcCU0QRZZxE03w7YsN+fpHr0Q14CGkJX0KaoJq0H90GDoCZWIWoIBcAUoCahVvUqepwA8AIXrM7DpkNLIf2eBhsVyetJZevPXwjyYCKpZpnIBBTwBH8Nm0DBWNUtfr9gOn8EcOAu6VGrZZKUZehwnR8BA0GRSTZDSLhvARXPRl3KHgmqPmrj9oNrTBnpulOiB6IHogeiB6IHogeiB6IFCeOA/zxKOoNvHli0AAAAASUVORK5CYII=" alt="" />
+              <span class="text-[#263238]">APP STORE</span>
+            </button>
+            <button
+              class="bg-white text-black flex justify-center font-sans font-semibold items-center text-sm py-3 px-5 gap-3 rounded-lg"
+            >
+              <img class="w-5 h-5" src="/mobile-Tailwind/assets/logo-google-BOEVHtnN.png" alt="" />
+              <span class="text-[#263238]">GOOGLE PLAY</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- right -->
+        <div
+          class="grid grid-cols-2 md:grid-cols-3 gap-6 md:justify-items-end text-sm"
+        >
+          <div class="space-y-2">
+            <div class="font-semibold">About Us</div>
+            <a href="#" class="block text-white/80 hover:text-white">Careers</a>
+            <a href="#" class="block text-white/80 hover:text-white">Press</a>
+            <a href="#" class="block text-white/80 hover:text-white">Blog</a>
+            <a href="#" class="block text-white/80 hover:text-white">Pricing</a>
+          </div>
+          <div class="space-y-2">
+            <div class="font-semibold">Resources</div>
+            <a href="#" class="block text-white/80 hover:text-white">Docs</a>
+            <a href="#" class="block text-white/80 hover:text-white"
+              >Community</a
+            >
+            <a href="#" class="block text-white/80 hover:text-white">Support</a>
+          </div>
+          <div class="space-y-2">
+            <div class="font-semibold">Social</div>
+            <div class="flex gap-3">
+              <img
+                class="w-5 h-5"
+                src="data:image/svg+xml,%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Transformed%20by:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%20-2%2020%2020'%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20fill='%23ffffff'%20stroke='%23ffffff'%3e%3cg%20id='SVGRepo_bgCarrier'%20stroke-width='0'/%3e%3cg%20id='SVGRepo_tracerCarrier'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20id='SVGRepo_iconCarrier'%3e%3ctitle%3etwitter%20[%23ffffff]%3c/title%3e%3cdesc%3eCreated%20with%20Sketch.%3c/desc%3e%3cdefs%3e%3c/defs%3e%3cg%20id='Page-1'%20stroke='none'%20stroke-width='1'%20fill='none'%20fill-rule='evenodd'%3e%3cg%20id='Dribbble-Light-Preview'%20transform='translate(-60.000000,%20-7521.000000)'%20fill='%23ffffff'%3e%3cg%20id='icons'%20transform='translate(56.000000,%20160.000000)'%3e%3cpath%20d='M10.29,7377%20C17.837,7377%2021.965,7370.84365%2021.965,7365.50546%20C21.965,7365.33021%2021.965,7365.15595%2021.953,7364.98267%20C22.756,7364.41163%2023.449,7363.70276%2024,7362.8915%20C23.252,7363.21837%2022.457,7363.433%2021.644,7363.52751%20C22.5,7363.02244%2023.141,7362.2289%2023.448,7361.2926%20C22.642,7361.76321%2021.761,7362.095%2020.842,7362.27321%20C19.288,7360.64674%2016.689,7360.56798%2015.036,7362.09796%20C13.971,7363.08447%2013.518,7364.55538%2013.849,7365.95835%20C10.55,7365.79492%207.476,7364.261%205.392,7361.73762%20C4.303,7363.58363%204.86,7365.94457%206.663,7367.12996%20C6.01,7367.11125%205.371,7366.93797%204.8,7366.62489%20L4.8,7366.67608%20C4.801,7368.5989%206.178,7370.2549%208.092,7370.63591%20C7.488,7370.79836%206.854,7370.82199%206.24,7370.70483%20C6.777,7372.35099%208.318,7373.47829%2010.073,7373.51078%20C8.62,7374.63513%206.825,7375.24554%204.977,7375.24358%20C4.651,7375.24259%204.325,7375.22388%204,7375.18549%20C5.877,7376.37088%208.06,7377%2010.29,7376.99705'%20id='twitter-[%23ffffff]'%3e%3c/path%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/svg%3e"
+                alt=""
+              />
+              <img
+                class="w-5 h-5"
+                src="data:image/svg+xml,%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Transformed%20by:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20fill='%23ffffff'%20width='800px'%20height='800px'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20id='SVGRepo_bgCarrier'%20stroke-width='0'/%3e%3cg%20id='SVGRepo_tracerCarrier'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20id='SVGRepo_iconCarrier'%3e%3cpath%20d='M12%202.03998C6.5%202.03998%202%206.52998%202%2012.06C2%2017.06%205.66%2021.21%2010.44%2021.96V14.96H7.9V12.06H10.44V9.84998C10.44%207.33998%2011.93%205.95998%2014.22%205.95998C15.31%205.95998%2016.45%206.14998%2016.45%206.14998V8.61998H15.19C13.95%208.61998%2013.56%209.38998%2013.56%2010.18V12.06H16.34L15.89%2014.96H13.56V21.96C15.9164%2021.5878%2018.0622%2020.3855%2019.6099%2018.57C21.1576%2016.7546%2022.0054%2014.4456%2022%2012.06C22%206.52998%2017.5%202.03998%2012%202.03998Z'/%3e%3c/g%3e%3c/svg%3e"
+                alt=""
+              />
+              <img
+                class="w-5 h-5"
+                src="data:image/svg+xml,%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Transformed%20by:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%200%20192%20192'%20xmlns='http://www.w3.org/2000/svg'%20fill='none'%3e%3cg%20id='SVGRepo_bgCarrier'%20stroke-width='0'/%3e%3cg%20id='SVGRepo_tracerCarrier'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20id='SVGRepo_iconCarrier'%3e%3cpath%20stroke='%23ffffff'%20stroke-width='12'%20d='M96%20162c-14.152%200-24.336-.007-32.276-.777-7.849-.761-12.87-2.223-16.877-4.741a36%2036%200%200%201-11.33-11.329c-2.517-4.007-3.98-9.028-4.74-16.877C30.007%20120.336%2030%20110.152%2030%2096c0-14.152.007-24.336.777-32.276.76-7.849%202.223-12.87%204.74-16.877a36%2036%200%200%201%2011.33-11.33c4.007-2.517%209.028-3.98%2016.877-4.74C71.663%2030.007%2081.847%2030%2096%2030c14.152%200%2024.336.007%2032.276.777%207.849.76%2012.87%202.223%2016.877%204.74a36%2036%200%200%201%2011.329%2011.33c2.518%204.007%203.98%209.028%204.741%2016.877.77%207.94.777%2018.124.777%2032.276%200%2014.152-.007%2024.336-.777%2032.276-.761%207.849-2.223%2012.87-4.741%2016.877a36%2036%200%200%201-11.329%2011.329c-4.007%202.518-9.028%203.98-16.877%204.741-7.94.77-18.124.777-32.276.777Z'/%3e%3ccircle%20cx='96'%20cy='96'%20r='30'%20stroke='%23ffffff'%20stroke-width='12'/%3e%3ccircle%20cx='135'%20cy='57'%20r='9'%20fill='%23ffffff'/%3e%3c/g%3e%3c/svg%3e"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10">
+        <div
+          class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4"
+        >
+          <p class="text-xs text-white/70">
+            © 2025 Made with Material Tailwind by Creative Tim | Distributed by
+            ThemeWagon.
+          </p>
+          <div class="flex items-center gap-4">
+            <button
+              class="bg-white text-black flex justify-center items-center text-xs py-2 px-3 gap-2 rounded-md"
+            >
+              <img class="w-4 h-4" src="data:image/png;base64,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" alt="" />
+              <span class="text-[#263238]">APP STORE</span>
+            </button>
+            <button
+              class="bg-white text-black flex justify-center items-center text-xs py-2 px-3 gap-2 rounded-md"
+            >
+              <img class="w-4 h-4" src="/mobile-Tailwind/assets/logo-google-BOEVHtnN.png" alt="" />
+              <span class="text-[#263238]">GOOGLE PLAY</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end footer -->
+  </body>
+</html>
